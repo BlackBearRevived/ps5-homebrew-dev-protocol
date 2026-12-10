@@ -29,8 +29,9 @@ def render(template, config, name):
         license_text += " " + text["releases"]
     if settings["license_extra"]:
         license_text += " " + settings["license_extra"]
+    credits = text["credits"].format(sdk_line=text[settings["sdk"]]) if settings["credits"] else ""
     return template.format(
-        sdk_line=text[settings["sdk"]],
+        credits=credits,
         license=license_text,
         trademarks=settings["trademarks"],
         gpl_ref=text["gpl_ref"] if settings["gpl"] else "",

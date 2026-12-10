@@ -9,6 +9,7 @@ trademarks = ""    # extra sentence appended to the affiliation bullet
 license_extra = "" # extra sentence appended to the license paragraph
 license = ""       # replaces the whole license paragraph when set
 gpl = true         # the project is GPL: cite its warranty sections
+credits = true     # false: the README credits its projects itself, so leave out Credits
 
 [text]
 built = "Built with the [PS5 Payload SDK](https://github.com/ps5-payload-dev/sdk) by John Törnblom (ps5-payload-dev)."
@@ -16,6 +17,13 @@ thanks = "Thanks to John Törnblom (ps5-payload-dev) for the [PS5 Payload SDK](h
 license = "Copyright © 2026 BlackBearReloaded. Licensed under GPL-3.0-or-later; see [LICENSE](LICENSE). Third-party components keep their own licenses."
 gpl_ref = " See sections 15 and 16 of the GPL."
 releases = "Binary releases are built from the tagged source in this repository."
+credits = """## Credits
+
+{sdk_line}
+Third-party components, authors and licenses are listed in
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+"""
 risk = """
 
 - **Use at your own risk.** Running homebrew requires a modified console, which
@@ -89,6 +97,7 @@ license_extra = "Each listed app is distributed by its own developer under the l
 
 [repos.ps5-native-app-boilerplate]
 releases = true
+credits = false    # its Acknowledgements section names the SDK and every other project
 
 [repos.ps5-opengl]
 releases = true
