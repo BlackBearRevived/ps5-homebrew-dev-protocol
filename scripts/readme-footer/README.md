@@ -1,11 +1,12 @@
 # README footer
 
-Every BlackBearReloaded repository ends its README with the same Credits,
-License, Disclaimer and AI assistance sections. They sit between the
-`bbr-footer` markers and are generated from `template.md`, with per-repository
-settings in `repos.toml`. Credits specific to a repository belong in its
-`THIRD_PARTY_NOTICES.md`, not in the footer. A repository whose README credits
-its projects itself (`credits = false`) leaves the Credits section out.
+Every BlackBearReloaded repository ends its README with the same License,
+Disclaimer and AI assistance sections. They sit between the `bbr-footer`
+markers and are generated from `template.md`, with per-repository settings in
+`repos.toml`. Credits specific to a repository belong in its README or its
+`THIRD_PARTY_NOTICES.md`, not in the footer. The footer has no Credits section
+unless a repository sets `credits = true`, which adds the Payload SDK thanks
+and a pointer to `THIRD_PARTY_NOTICES.md`.
 
 To change the wording, edit `template.md` or `repos.toml`, then run the sync
 against a directory that holds one clone of each repository:
