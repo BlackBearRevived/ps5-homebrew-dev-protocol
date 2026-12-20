@@ -71,7 +71,6 @@ param(
     [int]$RuntimeReleaseTimeoutSeconds = 45,
     [switch]$UseExistingRegistration,
     [switch]$SkipVideoReadiness,
-    [switch]$PreserveExistingChiaki,
     [int]$ObservationSeconds = 10
 )
 
@@ -106,11 +105,7 @@ $chiakiStream = $null
 $evidenceWarnings = [Collections.Generic.List[string]]::new()
 $existingChiaki = @(Get-Process chiaki -ErrorAction SilentlyContinue)
 if ($existingChiaki) {
-    if ($PreserveExistingChiaki) {
-        throw 'A Chiaki process already exists; close it or omit -PreserveExistingChiaki'
-    }
-    $existingChiaki | Stop-Process
-    Start-Sleep -Seconds 1
+    throw 'A Chiaki process already exists. Leave its Remote Play session untouched and run this cycle when it is closed.'
 }
 
 function Start-ChiakiStream {

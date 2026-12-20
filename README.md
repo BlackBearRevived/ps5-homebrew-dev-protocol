@@ -65,7 +65,8 @@ and a person's eyes answer the same questions without it
 ([Fast console cycles](docs/FAST_CYCLES.md)). The Windows cycle that used it,
 `Invoke-Ps5Cycle.ps1`, is kept only for projects that still call it. When a
 question still needs the console's own screen or a button press, an agent can
-drive chiaki-ng itself ([Remote Play](docs/REMOTE_PLAY.md)).
+drive chiaki-ng itself ([Remote Play](docs/REMOTE_PLAY.md)). The legacy cycle
+stops if Chiaki is already running, leaving that Remote Play session alone.
 
 ## Quick start
 
