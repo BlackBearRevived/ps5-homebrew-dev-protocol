@@ -18,6 +18,7 @@ Closed optional ports do not fail a run unless the experiment declared them.
 | MemDBG | PS5 TCP `9020` when used | Optional process/module/memory view. Start read-only; writes, stops, and breakpoints require a separate experiment. |
 | PS5-Debug-NG | PS5 TCP `744` (typical) | Optional independent exception/process evidence. Attaching can alter timing. |
 | IDA + PS5 plugin/MCP | Offline | Static hypotheses from hashed inputs. Decompiled code is inference, not hardware proof. |
+| chiaki-ng Remote Play | PS5 TCP `9295` | Last-resort screen and input when logs cannot answer ([REMOTE_PLAY.md](REMOTE_PLAY.md)). One stream per console; never Settings or updates. |
 | Checkpoint receiver | PC TCP port chosen by the project (for example `8767`) | Ordered app-owned HTTP stages. Verify the listening PID and use a run-specific path. |
 
 Use WSL for probes, FTP, hashing, controller traffic, and log filtering. Use

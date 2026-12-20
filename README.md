@@ -63,7 +63,9 @@ Remote Play is not needed. Earlier versions watched the console through chiaki-n
 to take screenshots; pictures drawn by a PC build of the app, the app's own log
 and a person's eyes answer the same questions without it
 ([Fast console cycles](docs/FAST_CYCLES.md)). The Windows cycle that used it,
-`Invoke-Ps5Cycle.ps1`, is kept only for projects that still call it.
+`Invoke-Ps5Cycle.ps1`, is kept only for projects that still call it. When a
+question still needs the console's own screen or a button press, an agent can
+drive chiaki-ng itself ([Remote Play](docs/REMOTE_PLAY.md)).
 
 ## Quick start
 

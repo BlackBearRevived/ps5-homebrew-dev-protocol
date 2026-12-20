@@ -15,6 +15,7 @@
 | Ports, debuggers, or helper scripts | [docs/TOOLS.md](docs/TOOLS.md) |
 | A new project | [docs/PROJECT_PLAN_TEMPLATE.md](docs/PROJECT_PLAN_TEMPLATE.md) |
 | Continuing another agent's work | [docs/HANDOFF_TEMPLATE.md](docs/HANDOFF_TEMPLATE.md) |
+| Seeing or operating the console screen | [docs/REMOTE_PLAY.md](docs/REMOTE_PLAY.md) |
 
 ## Working
 
